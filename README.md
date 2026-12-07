@@ -12,6 +12,8 @@ Golden QA app for **MOD-8032 Scenario S3** — **block M-Container-Mono at Recom
 
 Unlike [docker/awesome-compose/spring-postgres](https://github.com/docker/awesome-compose/tree/master/spring-postgres), this is **one app / one service** (no separate DB service module tree).
 
+**Size:** ~**12,000+** lines of Java (generated domain + analytics services for realistic scan volume). Regenerate with `python tools/generate_loc.py`.
+
 ## Local run
 
 ```bash
